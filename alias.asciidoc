@@ -1,0 +1,39 @@
+alias ll='ls -lh'
+alias la='ls -A'
+
+alias lct='ls -ct' #sort by ctime
+alias llct='ll -ct'
+alias llctr='ll -ctr'
+alias lctr='ls -ctr'
+alias lmt='ls -t' #sort by mtime
+alias llmt='ll -t'
+alias llmtr='ll -tr'
+alias lmtr='ls -tr'
+alias lat='ls -ut' #sort by atime
+alias llat='ll -ut'
+alias llatr='ll -utr'
+alias latr='ls -utr'
+alias lx='ls -X' #sort by extension
+alias llx='ll -X'
+alias lls='ll -S' #sort by size
+alias llsr='ll -Sr'
+
+alias li='ls -I' #--ignore=PATTERN
+alias lr='ls -R' #--recursive
+alias llhd='ls -lhd'
+alias llk='ll --block-size=K'
+alias llm='ll --block-size=M'
+
+alias dfh='df -hPx tmpfs -x devtmpfs'
+
+alias pscpu='ps -eo pid,pcpu,rss,stime,time,cmd --sort=-pcpu --columns=136 | head -n6'
+alias psmem='ps -eo pid,pcpu,rss,stime,time,cmd --sort=-rss --columns=136 | head -n6'
+alias mcm='free -m && echo "--sort=-pcpu" && pscpu && echo "--sort=-rss" && psmem'
+
+alias te='/usr/bin/time -f "%E"'
+alias nlt='netstat -lt4'
+
+alias sig='node signalmaster-master/server.js &'
+alias dia='supervisor connection.im/dialer.js &'
+alias con='connection.im/connection.py &'
+alias kc='kill `pgrep python3`'
